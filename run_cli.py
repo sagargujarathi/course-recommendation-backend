@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 Command-line interface runner for Grade Prediction System
 """

@@ -10,7 +10,10 @@ def test_predictor():
     print("=" * 50)
     
     try:
-        predictor = GradePredictor()
+        # Get the ML directory path relative to the project root
+        project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        models_dir = os.path.join(project_root, "ML")
+        predictor = GradePredictor(models_dir=models_dir)
         print("✅ Model loaded successfully!")
     except Exception as e:
         print(f"❌ Failed to load model: {e}")
